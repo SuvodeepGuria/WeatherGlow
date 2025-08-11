@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherGlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <video id="backgroundvideo" src="1.webm" autoplay muted loop playsinline></video>
+    <div class="content">
+        <h1 id="name">WeatherGlow</h1>
+        <div id="searchSection"><input id="inputSection" type="text" placeholder="Search City"><button id="searchButton"type="submit">🔍</button></div>
+        <div id="weatherResult" margin-top: 15px;"></div>
+    </div>
+    <script>
+        const videoSpeed=document.getElementById("backgroundvideo");
+        videoSpeed.playbackRate=0.8;
+    </script>
+</body>
+<script src="script.js"></script>
+
+<footer>
+    <p id="DevelopedBy">Developed by <b><a id="Suvodeep" href="https://github.com/SuvodeepGuria">Suvodeep Guria</a></b></p>
+</footer>
+</html>

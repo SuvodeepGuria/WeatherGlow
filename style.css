@@ -1,0 +1,86 @@
+body{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+}
+#backgroundvideo {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;            
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: -1;
+}
+
+.content {
+    height: 85vh;
+    width: 40%;
+    margin-left: 30%;
+    /* margin-top: 5%; */
+    position: relative;
+    color: white;
+    text-align: center;
+    background-color: rgba(70, 131, 180, 0.415);
+    border-radius: 5%;
+}
+#searchSection {
+    width: 100%;
+    height: 30%;
+    margin: 0 auto; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    /* padding: 10px 0; */
+}
+#name{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bold;
+}
+#inputSection{
+    width: 60%;
+    height: 25%;
+    background-color: rgba(0, 0, 0, 0.258);
+    border: none;
+    outline: none;
+    color: white; 
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: white;
+    font-weight: bold;
+    font-size: large;
+}
+#searchButton{
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 30px;
+}
+#weatherResult {
+  color: black;
+  font-family: Arial, sans-serif;
+  font-size: 1.1rem;
+}
+#weatherResult hr {
+  border: 1px solid rgba(255,255,255,0.3);
+  /* margin: 10px 0; */
+}
+
+img{
+    align-items: center;
+}
+#Suvodeep{
+    text-decoration: none;
+    color: default;
+}
+footer{
+    text-align: center;
+}
+#DevelopedBy{
+    font-family: Arial, Helvetica, sans-serif;
+}
