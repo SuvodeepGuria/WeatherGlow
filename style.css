@@ -1,15 +1,17 @@
-body{
+body {
     margin: 0;
     padding: 0;
     height: 100%;
-    overflow: hidden;
+    overflow-x: hidden;
+    font-family: Arial, Helvetica, sans-serif;
 }
+
 #backgroundvideo {
     position: fixed;
     top: 50%;
     left: 50%;
     min-width: 100%;
-    min-height: 100%;            
+    min-height: 100%;
     width: auto;
     height: auto;
     transform: translate(-50%, -50%);
@@ -18,69 +20,106 @@ body{
 }
 
 .content {
-    height: 85vh;
-    width: 40%;
-    margin-left: 30%;
-    /* margin-top: 5%; */
-    position: relative;
+    height: auto;
+    max-width: 600px;
+    width: 80%;
+    margin: 5% auto;
+    padding: 20px;
     color: white;
     text-align: center;
     background-color: rgba(70, 131, 180, 0.415);
-    border-radius: 5%;
+    border-radius: 15px;
 }
+
 #searchSection {
     width: 100%;
-    height: 30%;
-    margin: 0 auto; 
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 10px;
-    /* padding: 10px 0; */
+    flex-wrap: wrap; /* Allows wrapping on small screens */
+    margin-bottom: 20px;
 }
-#name{
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+#name {
     font-weight: bold;
+    margin-bottom: 15px;
 }
-#inputSection{
-    width: 60%;
-    height: 25%;
+
+#inputSection {
+    flex: 1;
+    min-width: 150px;
+    padding: 8px;
     background-color: rgba(0, 0, 0, 0.258);
     border: none;
     outline: none;
-    color: white; 
-    border-bottom-width: 1px;
-    border-bottom-style: solid;
-    border-bottom-color: white;
+    color: white;
+    border-bottom: 1px solid white;
     font-weight: bold;
-    font-size: large;
+    font-size: 1rem;
 }
-#searchButton{
+
+#searchButton {
     background-color: transparent;
     border: none;
     cursor: pointer;
     font-size: 30px;
 }
+
 #weatherResult {
-  color: black;
-  font-family: Arial, sans-serif;
-  font-size: 1.1rem;
-}
-#weatherResult hr {
-  border: 1px solid rgba(255,255,255,0.3);
-  /* margin: 10px 0; */
+    color: black;
+    font-size: 1.1rem;
 }
 
-img{
+#weatherResult hr {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+img {
     align-items: center;
 }
-#Suvodeep{
+
+#Suvodeep {
     text-decoration: none;
-    color: default;
+    color: inherit;
 }
-footer{
+
+footer {
     text-align: center;
+    margin: 20px 0;
 }
-#DevelopedBy{
-    font-family: Arial, Helvetica, sans-serif;
+
+@media (max-width: 768px) {
+    .content {
+        width: 90%;
+        padding: 15px;
+    }
+
+    #name {
+        font-size: 1.8rem;
+    }
+
+    #inputSection {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    #searchSection {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    #inputSection {
+        width: 100%;
+        text-align: center;
+    }
+
+    #searchButton {
+        font-size: 26px;
+    }
+
+    #name {
+        font-size: 1.5rem;
+    }
 }
